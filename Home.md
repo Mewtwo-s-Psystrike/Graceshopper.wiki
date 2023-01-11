@@ -28,13 +28,6 @@ Utilize ConnectionString
 Index.js
 - export db 
 
-Jaycee: Users (register / login)
-Andy: Cart
-Nicholas: Cars (createCars, editCars)
-Marcus: Cars (getAllCars, deleteCars)
-Marcus: Front-End(Routes / Links, Components)
-
-
 **CARS**
 - Must have title, description, price, and inventory quantity
 - Must belong to at least one category
